@@ -1,0 +1,9 @@
+[KIMO]
+Name="Netflix"
+Version="1.0.0"
+Developer="Netflix"
+Description="Movies and series"
+Category="Streaming"
+Type="web"
+Url="https://www.netflix.com"
+Featured="yes"

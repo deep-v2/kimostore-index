@@ -1,0 +1,10 @@
+[KIMO]
+Name="Puzzle Box"
+Version="1.0.0"
+Developer="KimoAnon"
+Description="Relaxing offline puzzles"
+Category="Games"
+Type="package"
+Download="https://github.com/deep-v2/kimo-puzzle-box/releases/download/v1.0.0/puzzle-box.kpk"
+Sha256="PUT-THE-SHA256-HERE"
+Wifi="no"

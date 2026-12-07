@@ -1,0 +1,8 @@
+[KIMO]
+Name="Twitch"
+Version="1.0.0"
+Developer="Twitch"
+Description="Live streams"
+Category="Streaming"
+Type="web"
+Url="https://www.twitch.tv"

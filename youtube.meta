@@ -1,0 +1,9 @@
+[KIMO]
+Name="YouTube"
+Version="1.0.0"
+Developer="Google"
+Description="Videos and music"
+Category="Streaming"
+Type="web"
+Url="https://www.youtube.com/tv"
+Featured="yes"
