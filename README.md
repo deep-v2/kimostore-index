@@ -54,7 +54,7 @@ chess.kpk  (a normal .zip renamed)
 Rules for packages:
 - Everything is local: no network unless `Wifi="yes"`.
 - Use the Gamepad API or plain arrow keys, Enter and Escape. Kimo's input mapper already turns controller buttons into those keys.
-- Keep it light. The target is 2 GB of RAM with no SSE4.2, so use canvas or DOM, not WebGL-heavy engines.
+- Keep it light. The target is a 2010 dual-core Pentium (P6100) with 2 GB of RAM and first-gen Intel HD graphics, so use canvas or DOM, not WebGL-heavy engines.
 - The TV unpacks it to `/KIMO/apps/kimo.app.<id>/www/` and keeps the `.kpk` in `/KIMO/pkg/`, so it can be reinstalled offline.
 
 ## Where to host the download (`Download=`)
