@@ -55,12 +55,15 @@ chess.kpk  (a normal .zip renamed)
 Rules for packages:
 - Everything is local: no network unless `Wifi="yes"`.
 - Use the Gamepad API or plain arrow keys, Enter and Escape. Kimo's input mapper already turns controller buttons into those keys.
-- Keep it light. The target is a 2010 dual-core Pentium (P6100) with 2 GB of RAM and first-gen Intel HD graphics, so use canvas or DOM, not WebGL-heavy engines.
-- The TV unpacks it to `/KIMO/apps/kimo.app.<id>/www/` and keeps the `.kpk` in `/KIMO/pkg/`, so it can be reinstalled offline.
+- Keep it light. The target is a 2010 dual-core Pentium (P6100) with 2 GB of RAM and first-gen Intel HD graphics. WebGL 2 works in software, but simple canvas or DOM games run best.
+- The TV unpacks it to `/var/lib/kimo/apps/<id>/www/`, serves it at `http://127.0.0.1:7700/apps/<id>/`, and keeps the `.kpk` in `/var/lib/kimo/pkg/` so it can be reinstalled offline.
+- `Sha256=` is required: the TV refuses a package without one, or one that doesn't match.
 
 ## Where to host the download (`Download=`)
 
-Don't put `.kpk` files in this repo; keep it small so the TV loads it fast. Give each app its own repo and use **GitHub Releases**:
+**Small packages (under ~1 MB)** can live in this repo's `packages/` folder, like `packages/puzzle-box.kpk` (its source is in `packages/puzzle-box/`). The link is `https://raw.githubusercontent.com/deep-v2/kimostore-index/main/packages/<file>.kpk`. The Store ignores everything in `packages/`; only `.meta` files at the root are apps.
+
+**Bigger packages** get their own repo and a **GitHub Release**, so this repo stays small and the TV loads it fast:
 
 1. Make a repo, for example `deep-v2/kimo-chess`, with the app's source.
 2. Zip the app folder, rename it to `chess.kpk`, and get its hash:

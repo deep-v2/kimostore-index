@@ -1,0 +1,9 @@
+[KIMO]
+Name="Pluto TV"
+Version="1.0.0"
+Developer="Pluto TV"
+Description="Free live TV channels"
+Category="Streaming"
+Type="web"
+Url="https://pluto.tv/live-tv"
+Featured="yes"

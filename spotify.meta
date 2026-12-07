@@ -1,0 +1,8 @@
+[KIMO]
+Name="Spotify"
+Version="1.0.0"
+Developer="Spotify"
+Description="Music and podcasts"
+Category="Music"
+Type="web"
+Url="https://open.spotify.com"
