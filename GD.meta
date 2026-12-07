@@ -1,0 +1,11 @@
+[KIMO]
+Name="Geometry Dash"
+Version="2.2081"
+Developer="RobTop Games"
+Description="Jump through the spikes!"
+Category="Games"
+Type="url"
+Download="https://github.com/deep-v2/kimo-chess/releases/download/v1.0.0/chess.kpk"
+Sha256="PUT-THE-SHA256-OF-chess.kpk-HERE"
+Wifi="no"
+Featured="yes"
