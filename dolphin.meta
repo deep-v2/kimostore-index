@@ -1,0 +1,12 @@
+[KIMO]
+Name="Dolphin"
+Version="2503"
+Developer="Dolphin Team"
+Description="GameCube and Wii games"
+Category="Games"
+Type="native"
+Packages="dolphin-emu"
+Exec="dolphin-emu"
+Size="90"
+; only listed on computers that can run it: OpenGL 3.3 graphics, a 2013+ processor (AVX2), 4 threads, 4 GB RAM
+Requires="gl>=3.3,avx2,threads>=4,ram>=3500"

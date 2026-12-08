@@ -1,0 +1,13 @@
+[KIMO]
+Name="RetroArch"
+Version="1.20.0"
+Developer="Libretro"
+Description="Retro games: NES, SNES, Genesis, Game Boy, GBA, DS, PlayStation"
+Category="Games"
+Type="native"
+; Debian packages (installed with apt on the TV), libretro cores from libretro's own server, the program to run
+Packages="retroarch retroarch-assets libretro-core-info libretro-nestopia libretro-snes9x libretro-genesisplusgx libretro-gambatte libretro-mgba libretro-desmume"
+Cores="pcsx_rearmed"
+Exec="retroarch"
+Size="150"
+Featured="yes"

@@ -1,0 +1,13 @@
+[KIMO]
+Name="PPSSPP"
+Version="1.0.0"
+Developer="Henrik Rydgård"
+Description="PSP games, inside RetroArch. Experimental on older laptops"
+Category="Games"
+Type="native"
+Packages="retroarch retroarch-assets libretro-core-info"
+Cores="ppsspp"
+Exec="retroarch"
+Size="60"
+; needs OpenGL 2 graphics and two processor threads
+Requires="gl>=2.0,threads>=2"

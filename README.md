@@ -29,13 +29,18 @@ Url="https://example.com"
 | `Developer` | yes | |
 | `Description` | no | One line, up to 80 characters. |
 | `Category` | no | `Streaming`, `Music`, `Games`, `Tools`, or anything new (it becomes a new Store tab). Default `Tools`. |
-| `Type` | no | `web` (default) or `package`. |
+| `Type` | no | `web` (default), `package` or `native` (Kimo OS 0.5+). |
 | `Url` | web apps | The `https://` page the kiosk opens. |
 | `Download` | packages | The `https://` link to the `.kpk` file. |
 | `Sha256` | packages | SHA-256 of the `.kpk`. The TV refuses the download if it doesn't match. |
 | `Wifi` | no | `yes`/`no`. Default: `yes` for web apps, `no` for packages. |
 | `Featured` | no | `yes` puts it on the Featured tab. |
 | `Unlisted` | no | `yes` hides the app from the Store but keeps it in the index: TVs that already have it keep it (and still get updates), nobody new can install it. Remove the line to bring it back. Needs Kimo OS 0.3.4 or newer. |
+| `Packages` | native | Debian packages the TV installs with apt, separated by spaces (`retroarch libretro-snes9x`). |
+| `Cores` | native | RetroArch cores Debian doesn't package, downloaded from libretro's own server (`pcsx_rearmed ppsspp`). |
+| `Exec` | native | The program to run, from those packages (`retroarch`, `dolphin-emu`), plus arguments. |
+| `Requires` | no | Only list the app on computers that can run it. Comma list of `gl>=3.3` (OpenGL level), `threads>=4`, `ram>=3500` (MB) and CPU features (`avx`, `avx2`, `sse4_1`, `sse4_2`). Computers that don't qualify never see it. |
+| `Size` | no | Rough download size in MB, shown before installing. |
 | `TV` | no | `yes` makes the browser present itself as a smart TV (`… SMART-TV; Tizen 4.0` added to the user agent) while this app is open. Needed for TV-style sites such as `youtube.com/tv`, which otherwise redirect to the desktop site. |
 
 Lines starting with `;` or `#` are comments. Keys are case-insensitive. Only `https://` links are accepted.
@@ -52,6 +57,8 @@ chess.kpk  (a normal .zip renamed)
 ├── app.js / style.css / assets/...
 └── (optional) app.meta  ← same format, the TV ignores it if this repo's copy differs
 ```
+
+**Native app (`Type="native"`).** A real Linux program from Debian: emulators, game ports. The TV installs `Packages` with apt (plus any `Cores` for RetroArch), then runs `Exec` full screen over the kiosk as the TV user. While it runs, the controller belongs to the program; the Guide button (or Home on the phone remote) quits back to Kimo. Games on USB drives and PC folders are mounted under `/media/kimo`, which is where RetroArch's file browser starts. Only works once Kimo OS is installed to disk (on the USB stick it would be lost at restart).
 
 Rules for packages:
 - Everything is local: no network unless `Wifi="yes"`.
