@@ -35,6 +35,7 @@ Url="https://example.com"
 | `Sha256` | packages | SHA-256 of the `.kpk`. The TV refuses the download if it doesn't match. |
 | `Wifi` | no | `yes`/`no`. Default: `yes` for web apps, `no` for packages. |
 | `Featured` | no | `yes` puts it on the Featured tab. |
+| `Unlisted` | no | `yes` hides the app from the Store but keeps it in the index: TVs that already have it keep it (and still get updates), nobody new can install it. Remove the line to bring it back. Needs Kimo OS 0.3.4 or newer. |
 | `TV` | no | `yes` makes the browser present itself as a smart TV (`… SMART-TV; Tizen 4.0` added to the user agent) while this app is open. Needed for TV-style sites such as `youtube.com/tv`, which otherwise redirect to the desktop site. |
 
 Lines starting with `;` or `#` are comments. Keys are case-insensitive. Only `https://` links are accepted.
